@@ -19,9 +19,22 @@ body{
     font-display: flex;
     height: inherit;
     justify-content: center;
+    position: relative;
+}
+/* Canvas background for moving 3D numbers */
+#bg-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 0;
+    pointer-events: none;
 }
 
 .wrapper{
+    position: relative;
+    z-index: 1;
     backdrop-filter: blur(5.5px);
     -webkit-backdrop-filter: blur(5px); 
     background: rgba(255,255,255,0.75);
@@ -30,7 +43,7 @@ body{
     box-shadow: 0 4px 3px rgba(35,35,35,0.1);
     color: #f4d5d5;
     backdrop-filter: blur(4px);
-    -webkit-backdrop-filter: blur(4px);;
+    -webkit-backdrop-filter: blur(4px);
     background: rgba(247, 198, 231, 0.3);
     border: 1px solid rgba(255,255,255,0.01);
     flex-basis: 400px;
